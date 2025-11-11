@@ -1,0 +1,55 @@
+# Flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+.dart_tool/
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Project metadata
+.metadata
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+
+# Android
+android/.gradle/
+android/app/build/
+android/build/
+
+# Linux
+linux/.dart_tool/
+linux/build/
+linux/CMakeFiles/
+
+# macOS
+macos/.dart_tool/
+macos/build/
+macos/Flutter/ephemeral/
+macos/Pods/
+
+# Windows
+windows/.dart_tool/
+windows/build/
+windows/CMakeFiles/
+
+# Web
+web/.dart_tool/
+web/build/
+
+# Other
+.DS_Store
+.env
+coverage/
+test/.test_coverage.dart
